@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Home Screen -->
+        <section id="home" class="screen">
+            <h1>Unit Converter</h1>
+            <p>Select a converter to get started</p>
+
+            <button onclick="showScreen('length')">
+                Length Converter
+            </button>
+
+            <button onclick="showScreen('weight')">
+                Weight Converter
+            </button>
+
+            <button onclick="showScreen('temperature')">
+                Temperature Converter
+            </button>
+        </section>
+
+        <!-- Length Screen -->
+        <section id="length" class="screen hidden">
+            <h1>Length Converter</h1>
+
+            <input type="number" id="lengthValue"
+                   placeholder="Enter value">
+
+            <select id="lengthFrom">
+                <option value="meter">Meter</option>
+                <option value="kilometer">Kilometer</option>
+                <option value="centimeter">Centimeter</option>
+                <option value="mile">Mile</option>
+            </select>
+
+            <select id="lengthTo">
+                <option value="kilometer">Kilometer</option>
+                <option value="meter">Meter</option>
+                <option value="centimeter">Centimeter</option>
+                <option value="mile">Mile</option>
+            </select>
+
+            <button onclick="convertLength()">Convert</button>
+            <h3 id="lengthResult"></h3>
+
+            <button class="back" onclick="showScreen('home')">
+                Back to Home
+            </button>
+        </section>
+
+        <!-- Weight Screen -->
+        <section id="weight" class="screen hidden">
+            <h1>Weight Converter</h1>
+
+            <input type="number" id="weightValue"
+                   placeholder="Enter value">
+
+            <select id="weightFrom">
+                <option value="kg">Kilogram</option>
+                <option value="gram">Gram</option>
+                <option value="pound">Pound</option>
+            </select>
+
+            <select id="weightTo">
+                <option value="gram">Gram</option>
+                <option value="kg">Kilogram</option>
+                <option value="pound">Pound</option>
+            </select>
+
+            <button onclick="convertWeight()">Convert</button>
+            <h3 id="weightResult"></h3>
+
+            <button class="back" onclick="showScreen('home')">
+                Back to Home
+            </button>
+        </section>
+
+        <!-- Temperature Screen -->
+        <section id="temperature" class="screen hidden">
+            <h1>Temperature Converter</h1>
+
+            <input type="number" id="tempValue"
+                   placeholder="Enter value">
+
+            <select id="tempFrom">
+                <option value="celsius">Celsius</option>
+                <option value="fahrenheit">Fahrenheit</option>
+                <option value="kelvin">Kelvin</option>
+            </select>
+
+            <select id="tempTo">
+                <option value="fahrenheit">Fahrenheit</option>
+                <option value="celsius">Celsius</option>
+                <option value="kelvin">Kelvin</option>
+            </select>
+
+            <button onclick="convertTemperature()">Convert</button>
+            <h3 id="tempResult"></h3>
+
+            <button class="back" onclick="showScreen('home')">
+                Back to Home
+            </button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
